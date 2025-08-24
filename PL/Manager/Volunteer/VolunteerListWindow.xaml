@@ -1,0 +1,50 @@
+﻿<Window x:Class="PL.Volunteer.VolunteerListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.Volunteer"
+        mc:Ignorable="d"
+        Title="VolunteerListWindow" Height="500" Width="455" Background="PaleTurquoise"
+        DataContext="{Binding RelativeSource={RelativeSource Mode=Self}}" Loaded="Window_Loaded" Closed="Window_Closed">
+    <!--External Grid-->
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40*"/>
+            <RowDefinition Height="500*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <!--Internal, Upper Grid-->
+        <Grid HorizontalAlignment="Stretch" Height="auto" Grid.Row="0" VerticalAlignment="Stretch" 
+Width="auto">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Label Content="Order By :" Grid.Column="0" Margin="0,1,152,-1" />
+            <ComboBox SelectedValue="{Binding VolunteerInListDataChoice, Mode=TwoWay}" ItemsSource="{Binding Source={StaticResource VolunteerCollectionKey}}" SelectionChanged="ComboBox_VolunteerInListDataChanged" Grid.ColumnSpan="2" Margin="67,6,198,4"  />
+
+        </Grid>
+        <!--<DataGrid   Grid.Row="1"  ItemsSource="{Binding Path=VolunteerList}" SelectedItem="{Binding SelectedVolunteer}" MouseDoubleClick="UpdateVolunteer_MouseDoubleClick" SelectionChanged="DataGrid_SelectionChanged"/>
+        <Button Grid.Row="2" Content="Add" HorizontalAlignment="Center"  Height="50" Width="100" Click="Button_Click"/>S-->
+        <DataGrid Grid.Row="1" ItemsSource="{Binding Path=VolunteerList}" SelectedItem="{Binding SelectedVolunteer}" SelectionChanged="DataGrid_SelectionChanged" MouseDoubleClick="UpdateVolunteer_MouseDoubleClick"  AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" />
+                <DataGridTextColumn Header="Name" Binding="{Binding Name}" />
+                <DataGridCheckBoxColumn Header="Active" Binding="{Binding active}" />
+                <DataGridTextColumn Header="Call Type In Progress" Binding="{Binding CallTypeInProgress}" />
+                <DataGridTemplateColumn Header="Actions" Width="*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="Delete" Width="100" HorizontalAlignment="Right" Click="DeleteButton_Click" 
+                                         MouseEnter="DeleteButton_MouseEnter" 
+     MouseLeave="DeleteButton_MouseLeave"/>
+
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button Grid.Row="2" Content="Add" HorizontalAlignment="Center" Height="50" Width="100" Click="Button_Click" />
+    </Grid>
+</Window>

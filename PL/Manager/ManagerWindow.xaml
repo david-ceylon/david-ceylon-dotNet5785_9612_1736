@@ -1,0 +1,62 @@
+﻿<Window x:Class="PL.ManagerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL"
+        mc:Ignorable="d"
+        Title="ManagerWindow" Height="450" Width="800" Background="PaleTurquoise"
+        DataContext="{Binding RelativeSource={RelativeSource Mode=Self}}" Loaded="Window_Loaded" Closed="Window_Closed">
+    <Window.Resources>
+        <local:InverseBooleanConverter x:Key="InverseBooleanConverter" />
+        <local:SimulatorButtonContentConverter x:Key="SimulatorButtonContentConverter" />
+    </Window.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="241*"/>
+            <RowDefinition Height="193*"/>
+        </Grid.RowDefinitions>
+        <Grid Height="auto" Grid.Row="0" Width="auto" Loaded="Grid_Loaded">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Label Content="{Binding CurrentTime}" HorizontalAlignment="Left" Margin="52,10,0,0"  FontWeight="Bold" FontSize="20" VerticalAlignment="Top" Width="277" Foreground="Blue" RenderTransformOrigin="0.501,0.537" Height="48"/>
+
+            <Button Content="add a minute" IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBooleanConverter}}" HorizontalAlignment="Left" Margin="52,63,0,0" VerticalAlignment="Top" Width="200" Click="btnAddOneMinute_Click" Foreground="Blue" Height="20"/>
+            <Button Content="add a hour" IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBooleanConverter}}" HorizontalAlignment="Left" Margin="52,88,0,0" VerticalAlignment="Top" Width="200" Click="btnAddOneHour_Click" Foreground="Blue" Height="20"/>
+            <Button Content="add a day" IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBooleanConverter}}" HorizontalAlignment="Left" Margin="52,113,0,0" VerticalAlignment="Top" Width="200" Click="btnAddOneDay_Click" Foreground="Blue" Height="20"/>
+            <Button Content="add a month" IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBooleanConverter}}" HorizontalAlignment="Left" Margin="52,137,0,0" VerticalAlignment="Top" Width="200" Click="btnAddOneMonth_Click" Foreground="Blue" Height="20"/>
+            <Button Content="add a year" IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBooleanConverter}}" HorizontalAlignment="Left" Margin="52,162,0,0" VerticalAlignment="Top" Width="200" Click="btnAddOneYear_Click" Foreground="Blue" Height="20"/>
+            <Label Content="Risk Range" HorizontalAlignment="Left" Margin="29,205,0,0" VerticalAlignment="Top" Height="26" Width="68"/>
+            <TextBox HorizontalAlignment="Left" Margin="102,209,0,0" TextWrapping="Wrap" Text="{Binding RiskRange}" VerticalAlignment="Top" Width="120" Height="18" />
+            <Button Content="Update" HorizontalAlignment="Left" Margin="227,206,0,0" VerticalAlignment="Top" Click="UpdateRiskRange_Click" Height="24" Width="51"/>
+        </Grid>
+        <Button Content="Reset DB" IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBooleanConverter}}" HorizontalAlignment="Left" Margin="69,104,0,0" Grid.Row="1" VerticalAlignment="Top" Height="35" Width="141" Click="ResetDB_Click"/>
+        <Button Content="Initialize" IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBooleanConverter}}" HorizontalAlignment="Left" Grid.Row="1" VerticalAlignment="Top" Height="35" Width="141" Click="Initialize_Click" Margin="69,55,0,0"/>
+        <Button Content="   Handle &#x0a; Volunteers" HorizontalAlignment="Center" Grid.Row="1" VerticalAlignment="Center" Height="84" Width="136" Click="btnVolunteers_Click"/>
+        <Button Content="   Handle &#x0a;     Calls" HorizontalAlignment="Left" Margin="587,0,0,0" VerticalAlignment="Center" Height="84" Width="136" Grid.Row="1" Click="BtnCalls_Click"/>
+
+        <Label Content="Clock advance rate :" Margin="459,80,189,127" HorizontalContentAlignment="Left" RenderTransformOrigin="0.78,0.56"/>
+        <TextBox Width="82" 
+                 Text="{Binding Interval, UpdateSourceTrigger=PropertyChanged}"
+                 IsEnabled="{Binding IsSimulatorRunning, Converter={StaticResource InverseBooleanConverter}}" Height="30" RenderTransformOrigin="0.846,0.819" Margin="587,82,131,129" />
+        <Button Content="{Binding IsSimulatorRunning, Converter={StaticResource SimulatorButtonContentConverter}}" Margin="486,121,145,58" Command="{Binding ToggleSimulatorCommand}" > 
+            <Button.Style>
+                <Style TargetType="Button">
+                    <Setter Property="Content" Value="{Binding IsSimulatorRunning, Converter={StaticResource SimulatorButtonContentConverter}}" />
+                    <Setter Property="Background" Value="Blue" />
+                    <Style.Triggers>
+                        <DataTrigger Binding="{Binding IsSimulatorRunning}" Value="True">
+                            <Setter Property="Background" Value="Red" />
+                        </DataTrigger>
+                    </Style.Triggers>
+                </Style>
+            </Button.Style>
+        </Button>
+
+
+
+    </Grid>
+</Window>
+

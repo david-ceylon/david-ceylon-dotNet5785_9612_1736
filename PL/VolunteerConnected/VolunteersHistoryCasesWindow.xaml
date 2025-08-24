@@ -1,0 +1,59 @@
+﻿<Window x:Class="PL.VolunteerConnected.VolunteersHistoryCasesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.VolunteerConnected"
+        mc:Ignorable="d"
+        Title="VolunteersHistoryCasesWindow" Height="450" Width="800" 
+        DataContext="{Binding RelativeSource={RelativeSource Mode=Self}}" Loaded="Window_Loaded" Closed="Window_Closed">
+    <!-- Main grid layout for the window -->
+    <Grid>
+        <!-- Define the row structure for the grid -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="49"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="285*"/>
+            <RowDefinition Height="52*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Label for "Sort by" selection -->
+        <Label Content="Sort by :" Margin="10,33,726,27" RenderTransformOrigin="-1.315,0.901"  Grid.Row="0" Grid.RowSpan="2"/>
+
+        <!-- ComboBox for sorting, bound to the dataToSort property -->
+        <ComboBox SelectedValue="{Binding dataToSort, Mode=TwoWay}" 
+                  ItemsSource="{Binding Source={StaticResource DataToSortClosedCallCollectionKey}}" 
+                  RenderTransformOrigin="0.5,0.5" Margin="79,36,566,33"  Grid.Row="0" Grid.RowSpan="2"  />
+
+        <!-- Label for "Filter by" selection -->
+        <Label Content="Filter by :" Margin="291,35,416,28"  Grid.Row="0" Grid.RowSpan="2"/>
+
+        <!-- ComboBox for filtering, bound to the dataToFilter property -->
+        <ComboBox SelectedValue="{Binding dataToFilter, Mode=TwoWay}" 
+                  ItemsSource="{Binding Source={StaticResource DataToFilterClosedCallCollectionKey}}"
+                  RenderTransformOrigin="0.253,0.925" Margin="364,36,281,33"  Grid.Row="0" />
+
+        <!-- Button to apply the selected filter -->
+        <Button Content="Apply Filter" Click="ApplyFilter_Click" Margin="594,40,86,35" 
+                RenderTransformOrigin="0.507,0.606" Grid.Row="0" Grid.RowSpan="2"/>
+
+        <!-- DataGrid to display the history of closed calls -->
+        <DataGrid Grid.Row="2" 
+                  ItemsSource="{Binding Path=HistoryCall}" 
+                  SelectedItem="{Binding HistoryCall}"  
+                  AutoGenerateColumns="False" 
+                  CanUserAddRows="False" 
+                  Margin="10,10,10,1">
+            <!-- Define the columns to display specific fields -->
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Call Id" Binding="{Binding Id}" />
+                <DataGridTextColumn Header="Call Type" Binding="{Binding CallType}"/>
+                <DataGridTextColumn Header="Address" Binding="{Binding Address}"/>
+                <DataGridTextColumn Header="Start Time" Binding="{Binding StartTime}"/>
+                <DataGridTextColumn Header="Start Treatment" Binding="{Binding StartTreatment}"/>
+                <DataGridTextColumn Header="Finish Treatment" Binding="{Binding FinishTreatment}"/>
+                <DataGridTextColumn Header="Finish Type" Binding="{Binding FinishType}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCall xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Call>
+    <id>1</id>
+    <callType>Accompaniment_To_Medical_Appointments</callType>
+    <address>17 HaYarkon St, Tel Aviv</address>
+    <latitude>32.0698224</latitude>
+    <longitude>34.7646106</longitude>
+    <startTime>2025-02-05T12:17:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T23:49:06</maxTime>
+  </Call>
+  <Call>
+    <id>2</id>
+    <callType>Medical_Transportation</callType>
+    <address>18 Basel St, Tel Aviv</address>
+    <latitude>32.0899969</latitude>
+    <longitude>34.7771691</longitude>
+    <startTime>2025-02-06T09:11:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T05:55:06</maxTime>
+  </Call>
+  <Call>
+    <id>3</id>
+    <callType>Medical_Transportation</callType>
+    <address>19 Dizengoff Square, Tel Aviv</address>
+    <latitude>32.0741198</latitude>
+    <longitude>34.7785973</longitude>
+    <startTime>2025-02-08T00:05:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T07:53:06</maxTime>
+  </Call>
+  <Call>
+    <id>4</id>
+    <callType>Urgent_Medical_Assistance</callType>
+    <address>20 Rabin Square, Tel Aviv</address>
+    <latitude>32.0804846</latitude>
+    <longitude>34.7806198</longitude>
+    <startTime>2025-02-07T19:33:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T12:41:06</maxTime>
+  </Call>
+  <Call>
+    <id>5</id>
+    <callType>Help_With_Medical_Paperwork</callType>
+    <address>21 H    aShalom Rd, Tel Aviv</address>
+    <latitude>32.0706793</latitude>
+    <longitude>34.8007315</longitude>
+    <startTime>2025-02-05T08:59:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T18:44:06</maxTime>
+  </Call>
+  <Call>
+    <id>6</id>
+    <callType>Help_With_Medical_Paperwork</callType>
+    <address>22 Begin Rd, Tel Aviv</address>
+    <latitude>32.0608593</latitude>
+    <longitude>34.7773972</longitude>
+    <startTime>2025-02-07T10:49:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T21:08:06</maxTime>
+  </Call>
+  <Call>
+    <id>7</id>
+    <callType>Essential_Shopping_Assistance</callType>
+    <address>23 Kaplan St, Tel Aviv</address>
+    <latitude>32.0740448</latitude>
+    <longitude>34.7867818</longitude>
+    <startTime>2025-02-05T04:28:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T21:52:06</maxTime>
+  </Call>
+  <Call>
+    <id>8</id>
+    <callType>Essential_Shopping_Assistance</callType>
+    <address>24 Menachem Begin Blvd, Tel Aviv</address>
+    <latitude>32.027603</latitude>
+    <longitude>34.85516399999999</longitude>
+    <startTime>2025-02-05T13:26:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T01:01:06</maxTime>
+  </Call>
+  <Call>
+    <id>9</id>
+    <callType>Essential_Shopping_Assistance</callType>
+    <address>25 HaMasger St, Tel Aviv</address>
+    <latitude>32.0638324</latitude>
+    <longitude>34.7854526</longitude>
+    <startTime>2025-02-06T15:14:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T20:47:06</maxTime>
+  </Call>
+  <Call>
+    <id>10</id>
+    <callType>Essential_Shopping_Assistance</callType>
+    <address>26 HaRakevet St, Tel Aviv</address>
+    <latitude>32.0627503</latitude>
+    <longitude>34.7795619</longitude>
+    <startTime>2025-02-06T05:12:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-09T23:33:06</maxTime>
+  </Call>
+  <Call>
+    <id>11</id>
+    <callType>Training_And_Prevention</callType>
+    <address>27 HaArba'a St, Tel Aviv</address>
+    <latitude>32.0703327</latitude>
+    <longitude>34.7878041</longitude>
+    <startTime>2025-02-06T15:27:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-11T05:11:06</maxTime>
+  </Call>
+  <Call>
+    <id>12</id>
+    <callType>Accompaniment_To_Medical_Appointments</callType>
+    <address>28 Yigal Alon St, Tel Aviv</address>
+    <latitude>32.0554939</latitude>
+    <longitude>34.7918615</longitude>
+    <startTime>2025-02-07T09:43:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T08:51:06</maxTime>
+  </Call>
+  <Call>
+    <id>13</id>
+    <callType>Essential_Shopping_Assistance</callType>
+    <address>29 HaShalom St, Tel Aviv</address>
+    <latitude>32.1428306</latitude>
+    <longitude>34.8296602</longitude>
+    <startTime>2025-02-05T12:45:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-09T23:59:06</maxTime>
+  </Call>
+  <Call>
+    <id>14</id>
+    <callType>Urgent_Medical_Assistance</callType>
+    <address>30 HaYarkon Park, Tel Aviv</address>
+    <latitude>32.0713978</latitude>
+    <longitude>34.765375</longitude>
+    <startTime>2025-02-06T01:45:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-11T04:31:06</maxTime>
+  </Call>
+  <Call>
+    <id>15</id>
+    <callType>Need_For_Medication</callType>
+    <address>31 HaTayasim Blvd, Tel Aviv</address>
+    <latitude>32.0574535</latitude>
+    <longitude>34.8046178</longitude>
+    <startTime>2025-02-05T16:42:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T07:11:06</maxTime>
+  </Call>
+  <Call>
+    <id>16</id>
+    <callType>Need_For_Medication</callType>
+    <address>32 HaAliya St, Tel Aviv</address>
+    <latitude>32.0583248</latitude>
+    <longitude>34.7732513</longitude>
+    <startTime>2025-02-06T14:10:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-10T17:51:06</maxTime>
+  </Call>
+  <Call>
+    <id>17</id>
+    <callType>Essential_Shopping_Assistance</callType>
+    <address>33 HaMered St, Tel Aviv</address>
+    <latitude>32.0649855</latitude>
+    <longitude>34.7642143</longitude>
+    <startTime>2025-02-08T05:47:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-18T16:31:06</maxTime>
+  </Call>
+  <Call>
+    <id>18</id>
+    <callType>Psychological_Support</callType>
+    <address>34 HaKovshim St, Tel Aviv</address>
+    <latitude>32.0698847</latitude>
+    <longitude>34.7663401</longitude>
+    <startTime>2025-02-05T19:48:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-17T15:19:06</maxTime>
+  </Call>
+  <Call>
+    <id>19</id>
+    <callType>Medical_Transportation</callType>
+    <address>35 HaRav Kook St, Tel Aviv</address>
+    <latitude>32.0708017</latitude>
+    <longitude>34.7682634</longitude>
+    <startTime>2025-02-07T22:43:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-15T12:23:06</maxTime>
+  </Call>
+  <Call>
+    <id>20</id>
+    <callType>Psychological_Support</callType>
+    <address>36 HaYarkon St, Tel Aviv</address>
+    <latitude>32.0718045</latitude>
+    <longitude>34.7655703</longitude>
+    <startTime>2025-02-05T03:16:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T15:26:06</maxTime>
+  </Call>
+  <Call>
+    <id>21</id>
+    <callType>Urgent_Medical_Assistance</callType>
+    <address>37 HaNevi'im St, Jerusalem</address>
+    <latitude>31.7836055</latitude>
+    <longitude>35.2213712</longitude>
+    <startTime>2025-02-07T09:51:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-18T16:16:06</maxTime>
+  </Call>
+  <Call>
+    <id>22</id>
+    <callType>Training_And_Prevention</callType>
+    <address>38 Jaffa St, Jerusalem</address>
+    <latitude>31.7817121</latitude>
+    <longitude>35.220315</longitude>
+    <startTime>2025-02-08T03:46:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T18:04:06</maxTime>
+  </Call>
+  <Call>
+    <id>23</id>
+    <callType>Help_With_Medical_Paperwork</callType>
+    <address>39 King David St, Jerusalem</address>
+    <latitude>31.772694</latitude>
+    <longitude>35.2227556</longitude>
+    <startTime>2025-02-08T05:02:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-15T20:29:06</maxTime>
+  </Call>
+  <Call>
+    <id>24</id>
+    <callType>Urgent_Medical_Assistance</callType>
+    <address>40 Ben Yehuda St, Jerusalem</address>
+    <latitude>31.78094919999999</latitude>
+    <longitude>35.2145696</longitude>
+    <startTime>2025-02-06T13:14:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-17T04:26:06</maxTime>
+  </Call>
+  <Call>
+    <id>25</id>
+    <callType>Psychological_Support</callType>
+    <address>41 Agron St, Jerusalem</address>
+    <latitude>31.7776993</latitude>
+    <longitude>35.2217815</longitude>
+    <startTime>2025-02-05T19:03:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-18T06:22:06</maxTime>
+  </Call>
+  <Call>
+    <id>26</id>
+    <callType>Need_For_Medication</callType>
+    <address>42 Emek Refaim St, Jerusalem</address>
+    <latitude>31.7629603</latitude>
+    <longitude>35.2185665</longitude>
+    <startTime>2025-02-07T06:29:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-17T02:01:06</maxTime>
+  </Call>
+  <Call>
+    <id>27</id>
+    <callType>Urgent_Medical_Assistance</callType>
+    <address>43 HaPalmach St, Jerusalem</address>
+    <latitude>31.7656465</latitude>
+    <longitude>35.2086855</longitude>
+    <startTime>2025-02-06T10:07:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T06:00:06</maxTime>
+  </Call>
+  <Call>
+    <id>28</id>
+    <callType>Help_With_Medical_Paperwork</callType>
+    <address>44 HaNasi St, Jerusalem</address>
+    <latitude>31.7706183</latitude>
+    <longitude>35.2147285</longitude>
+    <startTime>2025-02-06T22:05:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T05:29:06</maxTime>
+  </Call>
+  <Call>
+    <id>29</id>
+    <callType>Help_With_Medical_Paperwork</callType>
+    <address>45 HaRav Kook St, Jerusalem</address>
+    <latitude>31.7835879</latitude>
+    <longitude>35.2208052</longitude>
+    <startTime>2025-02-07T16:57:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-15T22:02:06</maxTime>
+  </Call>
+  <Call>
+    <id>30</id>
+    <callType>Accompaniment_To_Medical_Appointments</callType>
+    <address>46 HaNevi'im St, Jerusalem</address>
+    <latitude>31.7837638</latitude>
+    <longitude>35.2220547</longitude>
+    <startTime>2025-02-06T16:22:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T05:07:06</maxTime>
+  </Call>
+  <Call>
+    <id>31</id>
+    <callType>Medical_Transportation</callType>
+    <address>47 HaTayasim Blvd, Jerusalem</address>
+    <latitude>31.7641631</latitude>
+    <longitude>35.206771</longitude>
+    <startTime>2025-02-07T16:53:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-17T23:00:06</maxTime>
+  </Call>
+  <Call>
+    <id>32</id>
+    <callType>Training_And_Prevention</callType>
+    <address>48 HaAliya St, Jerusalem</address>
+    <latitude>31.7839299</latitude>
+    <longitude>35.2036208</longitude>
+    <startTime>2025-02-05T07:52:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T16:44:06</maxTime>
+  </Call>
+  <Call>
+    <id>33</id>
+    <callType>Training_And_Prevention</callType>
+    <address>49 HaMered St, Jerusalem</address>
+    <latitude>31.78601939999999</latitude>
+    <longitude>35.2045653</longitude>
+    <startTime>2025-02-05T21:18:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T06:04:06</maxTime>
+  </Call>
+  <Call>
+    <id>34</id>
+    <callType>Psychological_Support</callType>
+    <address>50 HaKovshim St, Jerusalem</address>
+    <latitude>31.768319</latitude>
+    <longitude>35.21371</longitude>
+    <startTime>2025-02-06T12:32:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T13:42:06</maxTime>
+  </Call>
+  <Call>
+    <id>35</id>
+    <callType>Psychological_Support</callType>
+    <address>51 HaYarkon St, Tel Aviv</address>
+    <latitude>32.0746384</latitude>
+    <longitude>34.7660942</longitude>
+    <startTime>2025-02-05T11:47:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-18T05:26:06</maxTime>
+  </Call>
+  <Call>
+    <id>36</id>
+    <callType>Medical_Transportation</callType>
+    <address>52 Dizengoff St, Tel Aviv</address>
+    <latitude>32.0754293</latitude>
+    <longitude>34.7753744</longitude>
+    <startTime>2025-02-05T16:58:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-18T02:47:06</maxTime>
+  </Call>
+  <Call>
+    <id>37</id>
+    <callType>Help_With_Medical_Paperwork</callType>
+    <address>53 Ibn Gabirol St, Tel Aviv</address>
+    <latitude>32.0773467</latitude>
+    <longitude>34.7811465</longitude>
+    <startTime>2025-02-06T13:54:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T20:03:06</maxTime>
+  </Call>
+  <Call>
+    <id>38</id>
+    <callType>Need_For_Medication</callType>
+    <address>54 Allenby St, Tel Aviv</address>
+    <latitude>32.0707348</latitude>
+    <longitude>34.7697016</longitude>
+    <startTime>2025-02-06T17:50:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-17T14:02:06</maxTime>
+  </Call>
+  <Call>
+    <id>39</id>
+    <callType>Medical_Transportation</callType>
+    <address>55 King George St, Tel Aviv</address>
+    <latitude>32.0745908</latitude>
+    <longitude>34.7755957</longitude>
+    <startTime>2025-02-05T13:15:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T17:23:06</maxTime>
+  </Call>
+  <Call>
+    <id>40</id>
+    <callType>Need_For_Medication</callType>
+    <address>56 Bialik St, Tel Aviv</address>
+    <latitude>32.073279</latitude>
+    <longitude>34.770982</longitude>
+    <startTime>2025-02-05T14:35:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-18T17:34:06</maxTime>
+  </Call>
+  <Call>
+    <id>41</id>
+    <callType>Urgent_Medical_Assistance</callType>
+    <address>57 Arlozorov St, Tel Aviv</address>
+    <latitude>32.086102</latitude>
+    <longitude>34.7785929</longitude>
+    <startTime>2025-02-06T12:18:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-17T17:48:06</maxTime>
+  </Call>
+  <Call>
+    <id>42</id>
+    <callType>Help_With_Medical_Paperwork</callType>
+    <address>58 Weizmann St, Tel Aviv</address>
+    <latitude>32.0897469</latitude>
+    <longitude>34.7906355</longitude>
+    <startTime>2025-02-07T03:20:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-18T02:22:06</maxTime>
+  </Call>
+  <Call>
+    <id>43</id>
+    <callType>Help_With_Medical_Paperwork</callType>
+    <address>59 Ben Yehuda St, Tel Aviv</address>
+    <latitude>32.0794608</latitude>
+    <longitude>34.7691162</longitude>
+    <startTime>2025-02-08T08:24:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-15T23:47:06</maxTime>
+  </Call>
+  <Call>
+    <id>44</id>
+    <callType>Training_And_Prevention</callType>
+    <address>60 Jabotinsky St, Tel Aviv</address>
+    <latitude>32.0914046</latitude>
+    <longitude>34.8285685</longitude>
+    <startTime>2025-02-05T07:56:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T11:07:06</maxTime>
+  </Call>
+  <Call>
+    <id>45</id>
+    <callType>Accompaniment_To_Medical_Appointments</callType>
+    <address>61 Frishman St, Tel Aviv</address>
+    <latitude>32.0797505</latitude>
+    <longitude>34.7769235</longitude>
+    <startTime>2025-02-08T12:35:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T22:43:06</maxTime>
+  </Call>
+  <Call>
+    <id>46</id>
+    <callType>Psychological_Support</callType>
+    <address>62 Gordon St, Tel Aviv</address>
+    <latitude>32.0811979</latitude>
+    <longitude>34.7764554</longitude>
+    <startTime>2025-02-06T15:08:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-15T13:45:06</maxTime>
+  </Call>
+  <Call>
+    <id>47</id>
+    <callType>Accompaniment_To_Medical_Appointments</callType>
+    <address>63 Bugrashov St, Tel Aviv</address>
+    <latitude>32.075427</latitude>
+    <longitude>34.7730205</longitude>
+    <startTime>2025-02-06T16:57:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-15T15:06:06</maxTime>
+  </Call>
+  <Call>
+    <id>48</id>
+    <callType>Essential_Shopping_Assistance</callType>
+    <address>64 Nordau Blvd, Tel Aviv</address>
+    <latitude>32.0919741</latitude>
+    <longitude>34.7791487</longitude>
+    <startTime>2025-02-06T12:12:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-16T20:09:06</maxTime>
+  </Call>
+  <Call>
+    <id>49</id>
+    <callType>Accompaniment_To_Medical_Appointments</callType>
+    <address>65 Yehuda Halevi St, Tel Aviv</address>
+    <latitude>32.0636049</latitude>
+    <longitude>34.7757823</longitude>
+    <startTime>2025-02-07T00:30:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-18T20:40:06</maxTime>
+  </Call>
+  <Call>
+    <id>50</id>
+    <callType>Accompaniment_To_Medical_Appointments</callType>
+    <address>66 HaYarkon St, Tel Aviv</address>
+    <latitude>32.0757219</latitude>
+    <longitude>34.7668008</longitude>
+    <startTime>2025-02-07T21:42:06</startTime>
+    <Description>I need medocs</Description>
+    <maxTime>2025-02-17T04:07:06</maxTime>
+  </Call>
+</ArrayOfCall>

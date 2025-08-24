@@ -1,0 +1,52 @@
+﻿<Window x:Class="PL.calls.CallsListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.calls"
+        mc:Ignorable="d"
+        Title="CallsListWindow" Height="450" Width="800" Background="PaleTurquoise"
+        DataContext="{Binding RelativeSource={RelativeSource Mode=Self}}" Loaded="Window_Loaded" Closed="Window_Closed">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="49"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="285*"/>
+            <RowDefinition Height="52*"/>
+        </Grid.RowDefinitions>
+        <Label Content="sort by :" Margin="10,33,726,27" RenderTransformOrigin="-1.315,0.901"  Grid.Row="0" Grid.RowSpan="2"/>
+        <ComboBox SelectedValue="{Binding CallSortChoice, Mode=TwoWay}" ItemsSource="{Binding Source={StaticResource CallInListCollectionKey}}" SelectionChanged="CbSortAndFilter_SelectionChanged" RenderTransformOrigin="0.253,0.925" Margin="79,36,566,33"  Grid.Row="0" Grid.RowSpan="2"  />
+        <Label   Content="Filter by :" Margin="318,21,389,42"  Grid.Row="0"  Grid.RowSpan="2"/>
+        <ComboBox SelectedValue="{Binding CallFilterChoice, Mode=TwoWay}" ItemsSource="{Binding Source={StaticResource CallInListCollectionKey}}" RenderTransformOrigin="0.253,0.925" SelectionChanged="CbSortAndFilter_SelectionChanged" Margin="389,21,256,1"  Grid.Row="0"  />
+        <Label Content="data to filter :" Margin="318,5,400,17" Grid.Row="1"/>
+        <TextBox Text="{Binding CallFilterChoiceData, UpdateSourceTrigger=PropertyChanged}" Margin="408,10,256,16" Grid.Row="1" LostFocus="TextBox_LostFocus"/>
+        <Button Content="Apply Filter" Click="ApplyFilter_Click" Margin="567,43,113,32" Grid.RowSpan="2"/>
+        <DataGrid  Grid.Row="2" ItemsSource="{Binding Path=CallsList, Mode=OneWay}" MouseDoubleClick="CallsDataGrid_MouseDoubleClick" SelectionChanged="DataGrid_SelectionChanged"  SelectedItem="{Binding SelectedCall}" AutoGenerateColumns="False" CanUserAddRows="False" Margin="10,10,10,1" >
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Call Id" Binding="{Binding CallId}"/>
+                <DataGridTextColumn Header="Call Type" Binding="{Binding CallType}"/>
+                <DataGridTextColumn Header="Statut" Binding="{Binding Status}"/>
+                <DataGridTextColumn Header="Remaining Time" Binding="{Binding RemainingTime, StringFormat=\{0:dd\\:hh\\:mm\\:ss\}}"/>
+                <DataGridTextColumn Header="Call Duration" Binding="{Binding CallDuration, StringFormat=\{0:dd\\:hh\\:mm\\:ss\}}"/>
+                <DataGridTextColumn Header="LastnVolunteer" Binding="{Binding LastVolunteer}"/>
+                <DataGridTextColumn Header="Sum Assignment" Binding="{Binding SumAssignment}"/>
+                <DataGridTemplateColumn Header="Actions" Width="*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <Button Content="Delete" Loaded="del_lead" Click="DeleteCall_Click" Margin="5"  MouseEnter="ActionButton_MouseEnter" 
+                                 MouseLeave="ActionButton_MouseLeave" />
+                                <!--IsEnabled="{Binding IsDeleteEnabled}"-->
+                                <Button Content="Cancel Assignment" Click="CancelAssignment_Click" Margin="5" MouseEnter="ActionButton_MouseEnter" 
+                                 MouseLeave="ActionButton_MouseLeave"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button Content="Add Call" Click="AddCall_Click" Margin="302,284,302,0" Grid.Row="2" Grid.RowSpan="2" />
+    </Grid>
+</Window>
+

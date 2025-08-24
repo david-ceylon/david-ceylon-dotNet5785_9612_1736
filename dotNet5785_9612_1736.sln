@@ -1,0 +1,91 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Stage0", "Stage0\Stage0.csproj", "{C813D79A-126A-4351-9326-EE756756E022}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{E0E52FEF-2834-401A-BE12-F332A899B0A3}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DalFacade", "DalFacade\DalFacade.csproj", "{9F0002F2-43A7-41C7-B9EF-1D02376D768F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DalList", "DalList\DalList.csproj", "{F0F32A6A-3AB1-4CFD-9507-1CD0162003EC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DalTest", "DalTest\DalTest.csproj", "{C6EA7FD1-6602-4B8C-9BDC-6F595C0E4887}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DalXml", "DalXml\DalXml.csproj", "{586B7A09-B1ED-4B0A-9920-43BA1CBC7C54}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "xml", "xml", "{5B5ED44F-E0E8-40E0-B9EA-869D79744634}"
+	ProjectSection(SolutionItems) = preProject
+		xml\assignments.xml = xml\assignments.xml
+		xml\calls.xml = xml\calls.xml
+		xml\dal-config.xml = xml\dal-config.xml
+		xml\data-config.xml = xml\data-config.xml
+		xml\volunteers.xml = xml\volunteers.xml
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BL", "BL\BL.csproj", "{7B616A6E-9FDF-477E-81C8-36D0EA31000F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlTest", "BlTest\BlTest.csproj", "{AC4A74D5-345E-46A3-9FB6-6EC358A0FDDB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PL", "PL\PL.csproj", "{BAB6A682-B7CE-45BF-952A-C3101BA7BBD4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Note", "Note", "{EEDF8195-05FA-4CEF-ACC3-C8DE518286F8}"
+	ProjectSection(SolutionItems) = preProject
+		Bonus.txt = Bonus.txt
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Doh_Siyoum_project", "Doh_Siyoum_project", "{BC6FCCF5-1A17-4443-BE52-C1D4B6DA84ED}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\..\Desktop\mini-projet\דוט_נט_תשפ_ה_-_דוח_סיום_פרויקט_-_למילוי_על_ידי_הסטודנטים-minip.docx = ..\..\..\Desktop\mini-projet\דוט_נט_תשפ_ה_-_דוח_סיום_פרויקט_-_למילוי_על_ידי_הסטודנטים-minip.docx
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C813D79A-126A-4351-9326-EE756756E022}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C813D79A-126A-4351-9326-EE756756E022}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C813D79A-126A-4351-9326-EE756756E022}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C813D79A-126A-4351-9326-EE756756E022}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F0002F2-43A7-41C7-B9EF-1D02376D768F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F0002F2-43A7-41C7-B9EF-1D02376D768F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F0002F2-43A7-41C7-B9EF-1D02376D768F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F0002F2-43A7-41C7-B9EF-1D02376D768F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0F32A6A-3AB1-4CFD-9507-1CD0162003EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0F32A6A-3AB1-4CFD-9507-1CD0162003EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0F32A6A-3AB1-4CFD-9507-1CD0162003EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0F32A6A-3AB1-4CFD-9507-1CD0162003EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6EA7FD1-6602-4B8C-9BDC-6F595C0E4887}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6EA7FD1-6602-4B8C-9BDC-6F595C0E4887}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6EA7FD1-6602-4B8C-9BDC-6F595C0E4887}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6EA7FD1-6602-4B8C-9BDC-6F595C0E4887}.Release|Any CPU.Build.0 = Release|Any CPU
+		{586B7A09-B1ED-4B0A-9920-43BA1CBC7C54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{586B7A09-B1ED-4B0A-9920-43BA1CBC7C54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{586B7A09-B1ED-4B0A-9920-43BA1CBC7C54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{586B7A09-B1ED-4B0A-9920-43BA1CBC7C54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B616A6E-9FDF-477E-81C8-36D0EA31000F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B616A6E-9FDF-477E-81C8-36D0EA31000F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B616A6E-9FDF-477E-81C8-36D0EA31000F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B616A6E-9FDF-477E-81C8-36D0EA31000F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC4A74D5-345E-46A3-9FB6-6EC358A0FDDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC4A74D5-345E-46A3-9FB6-6EC358A0FDDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC4A74D5-345E-46A3-9FB6-6EC358A0FDDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC4A74D5-345E-46A3-9FB6-6EC358A0FDDB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BAB6A682-B7CE-45BF-952A-C3101BA7BBD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAB6A682-B7CE-45BF-952A-C3101BA7BBD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAB6A682-B7CE-45BF-952A-C3101BA7BBD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAB6A682-B7CE-45BF-952A-C3101BA7BBD4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3C8C41D-878C-4415-ACA2-3C91AC0070B4}
+	EndGlobalSection
+EndGlobal

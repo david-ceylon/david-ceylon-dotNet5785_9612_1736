@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<BaseOutputPath>$(SolutionDir)\bin\</BaseOutputPath>
+		<OutputPath>$(SolutionDir)\bin\</OutputPath>
+		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+		<AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+		<UseCommonOutputDirectory>true</UseCommonOutputDirectory>
+		<RootNamespace />
+	</PropertyGroup>
+	<ItemGroup>
+	  <ProjectReference Include="..\DalFacade\DalFacade.csproj" />
+	  <ProjectReference Include="..\DalList\DalList.csproj" />
+	  <ProjectReference Include="..\DalTest\DalTest.csproj" />
+	  <ProjectReference Include="..\DalXml\DalXml.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="BlImplementation\" />
+	</ItemGroup>
+	<ItemGroup>
+	  <PackageReference Include="Google.Apis.Gmail.v1" Version="1.68.0.3427" />
+	  <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2903.40" />
+	  <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+	  <PackageReference Include="Newtonsoft.Json.Bson" Version="1.0.3" />
+	</ItemGroup>
+</Project>

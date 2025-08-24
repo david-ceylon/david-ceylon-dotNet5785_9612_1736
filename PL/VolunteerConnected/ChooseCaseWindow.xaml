@@ -1,0 +1,86 @@
+﻿<Window x:Class="PL.VolunteerConnected.ChooseCaseWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.VolunteerConnected" 
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        mc:Ignorable="d"
+        Title="Choose Case" Height="450" Width="800"
+        DataContext="{Binding RelativeSource={RelativeSource Mode=Self}}" Loaded="Window_Loaded" Closed="Window_Closed">
+    <Grid>
+        <!-- Define two columns for layout -->
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="199*"/>
+            <!-- First column with relative width -->
+            <ColumnDefinition Width="201*"/>
+            <!-- Second column with relative width -->
+        </Grid.ColumnDefinitions>
+
+        <!-- Define four rows for layout -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="0"/>
+            <!-- Header row -->
+            <RowDefinition Height="Auto" MinHeight="94.96"/>
+            <!-- Auto-sized row -->
+            <RowDefinition Height="287*"/>
+            <!-- Main content row -->
+            <RowDefinition Height="52*"/>
+            <!-- Footer row -->
+        </Grid.RowDefinitions>
+
+        <!-- Label for sorting options -->
+        <Label Content="Sort by :" Margin="10,33,387,36" RenderTransformOrigin="-1.315,0.901"  Grid.Row="1"/>
+
+        <!-- ComboBox to select sorting criteria -->
+        <ComboBox SelectedValue="{Binding dataToSort, Mode=TwoWay}" ItemsSource="{Binding Source={StaticResource DataToSortOpenCallCollectionKey}}" 
+            RenderTransformOrigin="0.5,0.5" Margin="79,39,227,30"  Grid.Row="1"  />
+
+        <!-- Label for filtering options -->
+        <Label   Content="Filter by :" Margin="307,34,61,35"  Grid.Row="1"/>
+
+        <!-- ComboBox to select filtering criteria -->
+        <ComboBox SelectedValue="{Binding dataToFilter, Mode=TwoWay}" ItemsSource="{Binding Source={StaticResource DataToFilterClosedCallCollectionKey}}"
+                  RenderTransformOrigin="0.253,0.925" Margin="1,38,245,31"  Grid.Row="1" Grid.Column="1" />
+
+        <!-- Button to apply the selected filter -->
+        <Button Content="Apply Filter" Click="ApplyFilter_Click" Margin="170,0,49,7" RenderTransformOrigin="0.507,0.606" Grid.Row="1" Grid.Column="1"/>
+
+        <!-- DataGrid to display available calls -->
+        <DataGrid  Grid.Row="2" ItemsSource="{Binding Path=AvailableCalls}" SelectedItem="{Binding selectedCall}" SelectionChanged="Call_SelectionChanged"  AutoGenerateColumns="False" CanUserAddRows="False" Margin="10,10,10,1" Grid.ColumnSpan="2" >
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Call Id" Binding="{Binding Id}" />
+                <DataGridTextColumn Header="Call Type" Binding="{Binding CallType}"/>
+                <DataGridTextColumn Header="Address" Binding="{Binding Address}"/>
+                <DataGridTextColumn Header="Start Time" Binding="{Binding StartTime}"/>
+                <DataGridTextColumn Header="Max Time" Binding="{Binding MaxTime}"/>
+                <DataGridTextColumn Header="Distance To Call" Binding="{Binding DistanceCallVolunteer}"/>
+                <DataGridTemplateColumn Header="Actions" Width="*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <!-- Button to choose a call -->
+                                <Button Content="Choose" 
+                                        Click="ChooseCall_Click" 
+                                        Margin="5"
+                                        MouseEnter="ChooseButton_MouseEnter" 
+                                        MouseLeave="ChooseButton_MouseLeave"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Button to edit the selected address -->
+        <Button Content="Edit Adress" HorizontalAlignment="Left" Margin="79,0,0,0" Grid.Row="3" VerticalAlignment="Center" Height="32" Width="134" RenderTransformOrigin="0.745,0.654" Click="Edit_Click" />
+        <!-- Placeholder for a map using WebView2 (currently commented out) -->
+        <!--
+        <wv2:WebView2  x:Name="Mapx" 
+                       HorizontalAlignment="Stretch" 
+                       VerticalAlignment="Stretch" 
+                       Grid.Column="1" 
+                       Grid.Row="2"/>
+        -->
+    </Grid>
+</Window>
